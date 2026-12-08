@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0-beta.8",
+  "version": "1.0.0-beta.9",
   "date": "2026-12-08",
-  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.8.apk",
-  "notes": "Recall documents: repair procedure, owner letter and defect report from NHTSA, saved offline, and turned into a job.",
+  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.9.apk",
+  "notes": "Small fixes to the Log sheet and recall jobs.",
   "win": {
-    "version": "1.0.0-beta.8",
+    "version": "1.0.0-beta.9",
     "date": "2026-12-08",
-    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.8.exe",
-    "notes": "Recall documents from NHTSA, saved into Manuals and turned into a job."
+    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.9.exe",
+    "notes": "Small fixes to the Log sheet and recall jobs."
   }
 }

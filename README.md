@@ -4,7 +4,7 @@ Beta builds of **Longblock** for Android and Windows, a shop book for your vehic
 
 ## Install (Android)
 
-1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.8](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.8.apk)**.
+1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.9](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.9.apk)**.
 2. Open the downloaded file and allow the install when Android asks.
 
 Older builds are in the [builds](builds) folder.
@@ -13,7 +13,7 @@ To update, install the new APK over the old one. Your garage carries over. **Don
 
 ## Install (Windows)
 
-1. Download **[Longblock Beta Setup 1.0.0-beta.8](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.8.exe)** (about 95 MB). Windows 10 or 11, 64-bit.
+1. Download **[Longblock Beta Setup 1.0.0-beta.9](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.9.exe)** (about 95 MB). Windows 10 or 11, 64-bit.
 2. Run it. The beta isn't code-signed yet, so Windows shows **"Windows protected your PC"**: click **More info → Run anyway**.
 3. To update, run the newer setup over the old one. Your garage carries over.
 
@@ -26,6 +26,8 @@ In the app: tap the **gear** at the top → **Setup and about** → **Tell us wh
 Each beta build works for 30 days, and the app tells you when a newer one is out.
 
 ## What's new
+
+**1.0.0-beta.9** (Dec 8, 2026): fixes the phone's + Log sheet always showing the mileage box, and labels jobs made from recall documents as such.
 
 **1.0.0-beta.8** (Dec 8, 2026, Android and Windows): **Recall documents.** In Trouble spots, each recall has a **Recall documents** button with NHTSA's repair procedure / TSB, the owner letter and the defect report. Open them, **Save** them to read offline (on Windows they go into Manuals), or tap **Make a job** to have the AI turn the repair procedure into a step-by-step job.
 
