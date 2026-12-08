@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0-beta.9",
+  "version": "1.0.0-beta.10",
   "date": "2026-12-08",
-  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.9.apk",
-  "notes": "Small fixes to the Log sheet and recall jobs.",
+  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.10.apk",
+  "notes": "Groundwork for Longblock accounts and cloud sync.",
   "win": {
-    "version": "1.0.0-beta.9",
+    "version": "1.0.0-beta.10",
     "date": "2026-12-08",
-    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.9.exe",
-    "notes": "Small fixes to the Log sheet and recall jobs."
+    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.10.exe",
+    "notes": "Groundwork for Longblock accounts and cloud sync."
   }
 }
