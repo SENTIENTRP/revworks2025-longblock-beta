@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0-beta.10",
+  "version": "1.0.0-beta.11",
   "date": "2026-12-08",
-  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.10.apk",
-  "notes": "Groundwork for Longblock accounts and cloud sync.",
+  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.11.apk",
+  "notes": "Every feature is unlocked for everyone now. Settings → AI shows the built-in AI (no key needed once accounts go live); your own key still works.",
   "win": {
-    "version": "1.0.0-beta.10",
+    "version": "1.0.0-beta.11",
     "date": "2026-12-08",
-    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.10.exe",
-    "notes": "Groundwork for Longblock accounts and cloud sync."
+    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.11.exe",
+    "notes": "Every feature is unlocked for everyone now. Settings → AI shows the built-in AI (no key needed once accounts go live); your own key still works."
   }
 }
