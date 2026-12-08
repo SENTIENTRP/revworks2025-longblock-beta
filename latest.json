@@ -2,5 +2,11 @@
   "version": "1.0.0-beta.4",
   "date": "2026-12-07",
   "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.4.apk",
-  "notes": "Bluetooth OBD-II scan tool, service reminders on your phone, daily recall checks, and receipt scanning."
+  "notes": "Bluetooth OBD-II scan tool, service reminders on your phone, daily recall checks, and receipt scanning.",
+  "win": {
+    "version": "1.0.0-beta.4",
+    "date": "2026-12-08",
+    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.4.exe",
+    "notes": "OBD-II logs and codes from the phone, recall watch, receipt scanning, and phone sync over home Wi-Fi."
+  }
 }

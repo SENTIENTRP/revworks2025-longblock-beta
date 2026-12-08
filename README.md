@@ -1,6 +1,6 @@
 # Longblock Beta
 
-Beta builds of **Longblock**, a shop book for your vehicles: specs, service schedule, fuel, parts on the shelf, step-by-step jobs, datalogs and a diagnostics assistant.
+Beta builds of **Longblock** for Android and Windows, a shop book for your vehicles: specs, service schedule, fuel, parts on the shelf, step-by-step jobs, datalogs and a diagnostics assistant.
 
 ## Install (Android)
 
@@ -11,6 +11,14 @@ Older builds are in the [builds](builds) folder.
 
 To update, install the new APK over the old one. Your garage carries over. **Don't uninstall first**, or your garage on the phone is deleted.
 
+## Install (Windows)
+
+1. Download **[Longblock Beta Setup 1.0.0-beta.4](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.4.exe)** (about 95 MB). Windows 10 or 11, 64-bit.
+2. Run it. The beta isn't code-signed yet, so Windows shows **"Windows protected your PC"**: click **More info → Run anyway**.
+3. To update, run the newer setup over the old one. Your garage carries over.
+
+**Phone and PC together:** in the Windows app open **My car → Phone sync** and scan the QR code from the phone app (**Everything → Phone sync**). Both need to be on the same home Wi-Fi. Allow Longblock through the Windows firewall when it asks.
+
 ## Feedback
 
 In the app: **Everything → About → Tell us what you found** (or **My car → About** if you turned simple mode off).
@@ -19,8 +27,9 @@ Each beta build works for 30 days, and the app tells you when a newer one is out
 
 ## What's new
 
-**1.0.0-beta.4** (Dec 7, 2026):
+**1.0.0-beta.4** (Dec 8, 2026):
 
+- **Windows beta**: the same beta for your PC, with sync to the phone app over home Wi-Fi.
 - **Scan tool** (Everything → Scan tool): connect a Bluetooth OBD-II adapter (ELM327, OBDLink, Vgate, Veepeak; classic or BLE). Read and clear codes and send them to Diagnose, check emissions readiness, read the odometer on newer cars, watch live data and record a log into Datalogs. Classic adapters need pairing in Android's Bluetooth settings first.
 - **Reminders**: phone notifications for service coming due and a heads-up a week before. Mileage between your updates is estimated from how much you drive.
 - **Recall watch**: checks NHTSA once a day and tells you about new recalls.
