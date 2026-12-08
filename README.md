@@ -4,7 +4,7 @@ Beta builds of **Longblock** for Android and Windows, a shop book for your vehic
 
 ## Install (Android)
 
-1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.6](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.6.apk)**.
+1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.7](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.7.apk)**.
 2. Open the downloaded file and allow the install when Android asks.
 
 Older builds are in the [builds](builds) folder.
@@ -26,6 +26,8 @@ In the app: tap the **gear** at the top → **Setup and about** → **Tell us wh
 Each beta build works for 30 days, and the app tells you when a newer one is out.
 
 ## What's new
+
+**1.0.0-beta.7** (Dec 8, 2026, Android): the real fix for the scan tool not loading. Also fixes phone reminders, keep-the-screen-on, and sharing files into Longblock from COBB Accesslink, which had the same problem.
 
 **1.0.0-beta.6** (Dec 8, 2026, Android): fixes the scan tool saying its Bluetooth part was missing, and phone reminders not being sent.
 

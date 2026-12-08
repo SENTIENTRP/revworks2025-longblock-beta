@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0-beta.6",
+  "version": "1.0.0-beta.7",
   "date": "2026-12-08",
-  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.6.apk",
-  "notes": "Fixes the scan tool not finding its Bluetooth part, and phone reminders not being sent.",
+  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.7.apk",
+  "notes": "Fixes the scan tool, reminders, keep-screen-on and Accesslink sharing on the phone.",
   "win": {
     "version": "1.0.0-beta.5",
     "date": "2026-12-08",
