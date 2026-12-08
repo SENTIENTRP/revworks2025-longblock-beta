@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0-beta.5",
+  "version": "1.0.0-beta.6",
   "date": "2026-12-08",
-  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.5.apk",
-  "notes": "Settings behind the gear at the top (AI key, phone options, sync, backups), and the scan tool fixes.",
+  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.6.apk",
+  "notes": "Fixes the scan tool not finding its Bluetooth part, and phone reminders not being sent.",
   "win": {
     "version": "1.0.0-beta.5",
     "date": "2026-12-08",
