@@ -4,7 +4,7 @@ Beta builds of **Longblock**, a shop book for your vehicles: specs, service sche
 
 ## Install (Android)
 
-1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.3](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.3.apk)**.
+1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.4](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.4.apk)**.
 2. Open the downloaded file and allow the install when Android asks.
 
 Older builds are in the [builds](builds) folder.
@@ -18,6 +18,13 @@ In the app: **Everything → About → Tell us what you found** (or **My car →
 Each beta build works for 30 days, and the app tells you when a newer one is out.
 
 ## What's new
+
+**1.0.0-beta.4** (Dec 7, 2026):
+
+- **Scan tool** (Everything → Scan tool): connect a Bluetooth OBD-II adapter (ELM327, OBDLink, Vgate, Veepeak; classic or BLE). Read and clear codes and send them to Diagnose, check emissions readiness, read the odometer on newer cars, watch live data and record a log into Datalogs. Classic adapters need pairing in Android's Bluetooth settings first.
+- **Reminders**: phone notifications for service coming due and a heads-up a week before. Mileage between your updates is estimated from how much you drive.
+- **Recall watch**: checks NHTSA once a day and tells you about new recalls.
+- **Scan a receipt** (+ Log → Scan a receipt, or on Spend): take a photo and the AI fills in the store, parts and prices. Tick Bin to put parts on the shelf.
 
 **1.0.0-beta.3** (Dec 7, 2026): Simpler to use. A setup guide on first launch walks you through adding your vehicle, the mileage, what you want to track and the free AI key. The phone now opens in simple mode: four buttons at the bottom (Home, + Log, Jobs, Everything), a quick Log sheet for fill-ups, services, mileage and receipts, and one Everything page with every section. Untick what you don't track to hide it, or turn simple mode off on the Everything page to get the full menus back.
 
