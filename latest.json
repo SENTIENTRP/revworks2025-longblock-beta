@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0-beta.7",
+  "version": "1.0.0-beta.8",
   "date": "2026-12-08",
-  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.7.apk",
-  "notes": "Fixes the scan tool, reminders, keep-screen-on and Accesslink sharing on the phone.",
+  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.8.apk",
+  "notes": "Recall documents: repair procedure, owner letter and defect report from NHTSA, saved offline, and turned into a job.",
   "win": {
-    "version": "1.0.0-beta.5",
+    "version": "1.0.0-beta.8",
     "date": "2026-12-08",
-    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.5.exe",
-    "notes": "Settings behind the gear at the top, and the scan tool for USB and paired Bluetooth OBD-II adapters."
+    "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.8.exe",
+    "notes": "Recall documents from NHTSA, saved into Manuals and turned into a job."
   }
 }
