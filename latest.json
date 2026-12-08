@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0-beta.2",
+  "version": "1.0.0-beta.3",
   "date": "2026-12-07",
-  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.2.apk",
-  "notes": "Fixes 'The diagnosis didn’t finish: Expected , or ]…' when the AI answer has small formatting mistakes. Failed AI lookups are now reported automatically."
+  "url": "https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.3.apk",
+  "notes": "Simpler to use: a setup guide on first launch, and a simple phone layout with Home, + Log, Jobs and Everything at the bottom."
 }
