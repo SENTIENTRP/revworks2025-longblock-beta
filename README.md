@@ -4,7 +4,7 @@ Beta builds of **Longblock** for Android and Windows, a shop book for your vehic
 
 ## Install (Android)
 
-1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.4](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.4.apk)**.
+1. On your phone, tap **[Download Longblock Beta 1.0.0-beta.5](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-1.0.0-beta.5.apk)**.
 2. Open the downloaded file and allow the install when Android asks.
 
 Older builds are in the [builds](builds) folder.
@@ -13,19 +13,25 @@ To update, install the new APK over the old one. Your garage carries over. **Don
 
 ## Install (Windows)
 
-1. Download **[Longblock Beta Setup 1.0.0-beta.4](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.4.exe)** (about 95 MB). Windows 10 or 11, 64-bit.
+1. Download **[Longblock Beta Setup 1.0.0-beta.5](https://github.com/SENTIENTRP/revworks2025-longblock-beta/raw/main/builds/Longblock-Beta-Setup-1.0.0-beta.5.exe)** (about 95 MB). Windows 10 or 11, 64-bit.
 2. Run it. The beta isn't code-signed yet, so Windows shows **"Windows protected your PC"**: click **More info → Run anyway**.
 3. To update, run the newer setup over the old one. Your garage carries over.
 
-**Phone and PC together:** in the Windows app open **My car → Phone sync** and scan the QR code from the phone app (**Everything → Phone sync**). Both need to be on the same home Wi-Fi. Allow Longblock through the Windows firewall when it asks.
+**Phone and PC together:** in both apps tap the **gear** at the top → **Phone sync**. Turn it on on the PC, then scan its QR code with the phone. Both need to be on the same home Wi-Fi. Allow Longblock through the Windows firewall when it asks.
 
 ## Feedback
 
-In the app: **Everything → About → Tell us what you found** (or **My car → About** if you turned simple mode off).
+In the app: tap the **gear** at the top → **Setup and about** → **Tell us what you found**.
 
 Each beta build works for 30 days, and the app tells you when a newer one is out.
 
 ## What's new
+
+**1.0.0-beta.5** (Dec 8, 2026):
+
+- **Settings** behind the gear at the top: your AI key (add, test, switch, remove), phone options, phone sync, backups, the setup guide and About, all in one place.
+- **Scan tool on Windows**: a USB OBD-II cable, or a classic Bluetooth adapter paired in Windows (it shows up as a COM port). Work → Scan tool.
+- **Scan tool on the phone** now always shows under Everything → Work, and says so if the app needs updating.
 
 **1.0.0-beta.4** (Dec 8, 2026):
 
